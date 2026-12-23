@@ -1,0 +1,5 @@
+*.csv text eol=lf
+# Preserve exact fixture bytes across platforms for sample verification.
+examples/workshop.md -text
+documents/** -text
+*.pdf binary

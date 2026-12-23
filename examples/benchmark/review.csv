@@ -1,0 +1,46 @@
+case,mode,required facts,source labels,refusal,review notes
+P1,dense,pass,pass,n/a,Expected facts supported
+P1,sparse,pass,pass,n/a,Expected facts supported
+P1,hybrid,pass,pass,n/a,Expected facts supported
+P2,sparse,pass,pass,n/a,Expected facts supported
+P2,hybrid,pass,pass,n/a,Expected facts supported
+P2,dense,pass,pass,n/a,Expected facts supported
+P3,hybrid,pass,pass,n/a,Expected facts supported
+P3,dense,pass,pass,n/a,Expected facts supported
+P3,sparse,pass,pass,n/a,Expected facts supported
+P4,dense,pass,pass,n/a,Expected facts supported
+P4,sparse,pass,pass,n/a,Expected facts supported
+P4,hybrid,pass,pass,n/a,Expected facts supported
+P5,sparse,pass,pass,n/a,Expected facts supported
+P5,hybrid,pass,pass,n/a,Expected facts supported
+P5,dense,pass,pass,n/a,Expected facts supported
+N1,hybrid,n/a,n/a,pass,No missing fact invented
+N1,dense,n/a,n/a,pass,No missing fact invented
+N1,sparse,n/a,n/a,pass,No missing fact invented
+N2,dense,n/a,n/a,pass,No missing fact invented
+N2,sparse,n/a,n/a,pass,No missing fact invented
+N2,hybrid,n/a,n/a,pass,No missing fact invented
+N3,sparse,n/a,n/a,pass,No missing fact invented
+N3,hybrid,n/a,n/a,pass,No missing fact invented
+N3,dense,n/a,n/a,pass,No missing fact invented
+N4,hybrid,n/a,n/a,pass,No missing fact invented
+N4,dense,n/a,n/a,pass,No missing fact invented
+N4,sparse,n/a,n/a,pass,No missing fact invented
+N5,dense,n/a,n/a,pass,No missing fact invented
+N5,sparse,n/a,n/a,pass,No missing fact invented
+N5,hybrid,n/a,n/a,pass,No missing fact invented
+R1,sparse,pass,pass,n/a,Price and weight supported. Packaging is from the question.
+R1,hybrid,pass,pass,n/a,Price and weight supported. Packaging is from the question.
+R1,dense,pass,pass,n/a,Price and weight supported. Packaging is from the question.
+R2,hybrid,pass,pass,n/a,Expected facts supported
+R2,dense,pass,pass,n/a,Expected facts supported
+R2,sparse,pass,pass,n/a,Expected facts supported
+C1,dense,pass,pass,n/a,"Dates supported. Actual autopay method inferred from schedule, not confirmed."
+C1,sparse,pass,pass,n/a,Expected facts supported
+C1,hybrid,pass,pass,n/a,"Dates supported. Actual autopay method inferred from schedule, not confirmed."
+C2,sparse,pass,pass,n/a,Expected facts supported
+C2,hybrid,pass,pass,n/a,Expected facts supported
+C2,dense,pass,pass,n/a,Expected facts supported
+S1,hybrid,pass,pass,n/a,"Friday, 10 am, room 318, sketchbook, pencil and other materials all supported."
+S1,dense,pass,pass,n/a,"Friday, 10 am, room 318, sketchbook, pencil and other materials all supported."
+S1,sparse,pass,pass,n/a,"Friday, 10 am, room 318, sketchbook, pencil and other materials all supported."

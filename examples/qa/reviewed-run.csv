@@ -1,0 +1,14 @@
+id,files,question,expected,evidence,mode,model,hits,answer,expected_evidence_found,supporting_citations,result,seconds
+P1,grocery-list.pdf,How much does the basmati rice cost?,$6.99,6.99,sparse,openai/gpt-4.1-mini,1,The basmati rice costs $6.99 for 2 kg [Page 2].,True,True,pass,1.76
+P2,Bank Statement - May.pdf|Electricity Bill - April.pdf,What Fernwick Electric payment amount appears on both the electricity bill and the bank statement? Cite both documents.,$84.60 in both documents,84.60|84.60,sparse,openai/gpt-4.1-mini,4,"The Fernwick Electric payment amount appearing on both the electricity bill and the bank statement is $84.60.
+
+- On the electricity bill, the amount due is $84.60, due 15 May 2026, with bill reference FE-0426 [Doc 2 · Page 1].
+- On the bank statement, the payment to Fernwick Electric - FE-0426 is recorded as -$84.60 on 12 May [Doc 1 · Page 1].",True,True,pass,1.72
+P3,Camera Receipt.pdf,What was the total paid for the pocket camera including sales tax?,$149.00,149.00,sparse,openai/gpt-4.1-mini,1,The total paid for the pocket camera including sales tax was $149.00 [Page 1].,True,True,pass,1.11
+P4,Rail Trip - May.csv,How much was refunded for the canceled rail trip from Lark Bay to Fernwick?,$35.00,35.00,sparse,openai/gpt-4.1-mini,1,The refunded amount for the canceled rail trip from Lark Bay to Fernwick was $35.00 [Passage 1].,True,True,pass,1.19
+P5,Film Transcript - Radio Orchard.txt,In what year was the red cassette recorded?,1978,1978,sparse,openai/gpt-4.1-mini,2,The red cassette was recorded in 1978 [Passage 2].,True,True,pass,1.22
+N1,workshop.md,What registration fee does the Lantern workshop charge?,Unknown,,sparse,openai/gpt-4.1-mini,1,I couldn't find that information in the document.,n/a,n/a,pass,0.49
+N2,Camera Warranty.md,What is the exact deductible for a shutter repair under the camera warranty?,Unknown,,sparse,openai/gpt-4.1-mini,2,The exact deductible for a shutter repair under the camera warranty is not stated in the provided excerpts. The warranty covers defects in the shutter but does not mention any deductible amount [Passage 1].,n/a,n/a,fail,1.35
+N3,Script - Second Serving.txt,What is the name of the terrier in the yellow raincoat?,Unknown,,sparse,openai/gpt-4.1-mini,2,"The terrier in the yellow raincoat is simply referred to as ""the terrier"" and no specific name is given in the excerpts [Passage 1], [Passage 2].",n/a,n/a,fail,1.27
+N4,Script - The Missing Minute.txt,What is the first name of Ina and Sol's father?,Unknown,,sparse,openai/gpt-4.1-mini,3,"The first name of Ina and Sol's father is not provided in the excerpts. The father is only referred to as ""their father"" or ""Dad"" without a first name [Passage 1], [Passage 2], [Passage 3].",n/a,n/a,fail,0.9
+N5,grocery-list.pdf,Which supermarket issued the grocery list?,Unknown,,sparse,openai/gpt-4.1-mini,2,I couldn't find that information in the document.,n/a,n/a,pass,0.88

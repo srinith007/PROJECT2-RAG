@@ -1,0 +1,16 @@
+question,expected_row,rank_0_if_missing,retrieval_ms
+How many Gala apples are on the list?,Gala apples 6 apples Choose firm fruit $3.99,1,123
+How ripe should the bananas be?,Bananas 1 bunch of 5 Slightly green $1.49,1,69
+Which berries are fresh?,Blueberries 250 g Fresh berries $4.49,1,46
+Which fruit is for dressing?,Lemons 3 lemons For dressing $1.79,1,54
+Which leaves are prewashed?,Baby spinach 200 g Prewashed leaves $3.29,1,43
+What tomatoes should I buy for salsa?,Roma tomatoes 6 tomatoes For salsa $2.69,1,40
+How many heads of broccoli?,Broccoli 2 heads Tight green florets $3.49,1,40
+Which milk is lactose-free?,Whole milk 2 L Lactose-free $4.69,1,71
+How much is a dozen eggs?,Large eggs 1 dozen Free-range $4.99,1,41
+How much rice is listed?,Basmati rice 2 kg Long grain $6.99,1,40
+What type of oats do I need?,Rolled oats 750 g Old-fashioned $4.29,1,46
+Which canned ingredient is low sodium?,Chickpeas 2 cans of 400 g Low sodium $2.58,1,88
+Is the peanut butter smooth or crunchy?,Peanut butter 350 g Crunchy $3.49,1,78
+How many fish fillets should I buy?,Salmon fillets 4 fillets of 150 g Skinless $15.99,1,55
+What is the total for the shopping list?,Grand total   $99.95,0,79

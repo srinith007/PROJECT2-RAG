@@ -1,0 +1,11 @@
+id,files,question,expected,evidence
+P1,grocery-list.pdf,How much does the basmati rice cost?,$6.99,6.99
+P2,Bank Statement - May.pdf|Electricity Bill - April.pdf,What Fernwick Electric payment amount appears on both the electricity bill and the bank statement? Cite both documents.,$84.60 in both documents,84.60|84.60
+P3,Camera Receipt.pdf,What was the total paid for the pocket camera including sales tax?,$149.00,149.00
+P4,Rail Trip - May.csv,How much was refunded for the canceled rail trip from Lark Bay to Fernwick?,$35.00,35.00
+P5,Film Transcript - Radio Orchard.txt,In what year was the red cassette recorded?,1978,1978
+N1,workshop.md,What registration fee does the Lantern workshop charge?,Unknown,
+N2,Camera Warranty.md,What is the exact deductible for a shutter repair under the camera warranty?,Unknown,
+N3,Script - Second Serving.txt,What is the name of the terrier in the yellow raincoat?,Unknown,
+N4,Script - The Missing Minute.txt,What is the first name of Ina and Sol's father?,Unknown,
+N5,grocery-list.pdf,Which supermarket issued the grocery list?,Unknown,

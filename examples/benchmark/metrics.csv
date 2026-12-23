@@ -1,0 +1,4 @@
+mode,full_evidence,any_evidence,median_retrieval_ms,median_total_ms,within_15s,precision_at_3,recall_at_3,returned_precision
+dense,10,10,91,1325,15,0.3333,1.0,0.5333
+sparse,10,10,1,1165,15,0.3333,1.0,0.7833
+hybrid,10,10,159,1293,15,0.3333,1.0,0.5333
